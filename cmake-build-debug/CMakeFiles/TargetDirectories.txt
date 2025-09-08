@@ -1,0 +1,3 @@
+C:/Users/Cesco/CLionProjects/RewDemo/cmake-build-debug/CMakeFiles/RewDemo.dir
+C:/Users/Cesco/CLionProjects/RewDemo/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Cesco/CLionProjects/RewDemo/cmake-build-debug/CMakeFiles/rebuild_cache.dir
